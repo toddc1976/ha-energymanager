@@ -222,7 +222,7 @@ command_line:
 
 # === ENERGY_MANAGER_SENSORS_END ===
 
-# === ENERGY_MANAGER_UPDATE_INPUTS_START v2.1.0 ===
+# === ENERGY_MANAGER_UPDATE_INPUTS_START v2.2.0 ===
 input_select:
   other_export_1_limit_type:
     name: "Export #1 Restriction"
