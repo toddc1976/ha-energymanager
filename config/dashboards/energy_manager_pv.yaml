@@ -210,6 +210,32 @@ views:
               - type: conditional
                 conditions:
                   - entity: input_select.electricity_provider
+                    state: Other
+                card:
+                  type: entities
+                  title: Bad Weather Definition
+                  entities:
+                    - entity: input_text.em_bad_weather_definition
+                      name: Definition (optional)
+              - type: conditional
+                conditions:
+                  - entity: input_select.electricity_provider
+                    state: Other
+                card:
+                  type: markdown
+                  content: >
+                    Leave blank to keep the existing storm detection. Enter **none** to use the rainfall amounts only.
+                    Or enter keywords in quotes, with exclusions in square brackets, e.g. "storm" [possible, chance of], "cyclone"
+                  card_mod:
+                    style: |
+                      ha-card {
+                        border-top: none;
+                        margin-top: -20px;
+                        margin-bottom: 20px;
+                      }
+              - type: conditional
+                conditions:
+                  - entity: input_select.electricity_provider
                     state: ["LocalVolts", "Amber Electric"]
                 card:
                   type: sensor
