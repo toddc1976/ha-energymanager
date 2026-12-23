@@ -2550,6 +2550,18 @@ input_text:
   other_tariff_plan_last_selected:
     name: Last selected electricity plan
 
+  em_bad_weather_definition:
+    name: Bad Weather Definition
+    icon: mdi:weather-lightning-rainy
+    min: 0
+    max: 255
+
+  em_bad_weather_reason:
+    name: Bad Weather Reason
+    icon: mdi:weather-lightning-rainy
+    min: 0
+    max: 255
+
 input_datetime:
   battery_install_date:
     name: Battery Install Date
